@@ -1,0 +1,15 @@
+# 测试数据文件
+# 格式: tag_name = value
+# 以#开头的行为注释
+
+device_id = test_plc_001
+
+temperature = 65.5
+humidity = 45.2
+pressure = 1.2
+status = 3
+heater_on = true
+flow_rate = 125.5
+motor_current = 45.2
+running = true
+fault = false
